@@ -1,16 +1,26 @@
-# React + Vite
+# Market Pulse Dashboard // DeafGecko
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A high-performance, technical monitoring interface built with a **Blue Carbon** aesthetic. This project transitions modern minimalist design into a functional market-tracking dashboard.
 
-Currently, two official plugins are available:
+## Tech Stack
+* **Framework:** React
+* **Styling:** Tailwind CSS v4
+* **Icons:** Lucide React
+* **Build Tool:** Vite
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
+* **Live System Clock:** Real-time UTC/Local time sync using React state hooks.
+* **Interactive Market Watchlist:** High-contrast data rows for tracking penny stocks and market volatility.
+* **Dynamic Analytics:** SVG-based growth charts with custom hover-state tooltips.
+* **Operator Interface:** Custom-branded sidebar with "DeafGecko" identity and system vitality indicators.
 
-## React Compiler
+## Design Philosophy
+This project utilizes a **Blue Carbon** theme, prioritizing deep-space grays (`#090a0c`) and electric cyan (`#00d1ff`). 
+* **Accessibility:** High-contrast font weights and distinct iconography ensure data is readable for all users.
+* **Responsive Layout:** A semantic grid system that adapts from complex desktop monitoring to simplified mobile views.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Deployment
+coming soon!
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+Developed by **DeafGecko** // 09 labs.
